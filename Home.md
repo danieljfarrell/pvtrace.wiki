@@ -42,8 +42,11 @@ Please contact me regarding commercial use of this software.
 1) Download and install the following:
 
 [Python 2.7](http://www.python.org/ftp/python/2.7/python-2.7-macosx10.3.dmg)
+
 [Numpy 1.6.1 for Python 2.7](http://sourceforge.net/projects/numpy/files/NumPy/1.6.1/numpy-1.6.1-py2.7-python.org-macosx10.3.dmg/download)
+
 [Matplotlib for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0-py2.7-python.org-macosx10.3.dmg/download)
+
 [Visual (a.k.a. VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Mac-Py2.7-5.71.zip)
 
 2. Join [github.com](http://www.github.com)
@@ -60,8 +63,11 @@ Please contact me regarding commercial use of this software.
 1) Download and install the following:
 
 [Python 2.7](http://www.python.org/ftp/python/2.7/python-2.7.msi)
+
 [Numpy 1.6.1 for Python 2.7](http://sourceforge.net/projects/numpy/files/NumPy/1.6.1/numpy-1.6.1-win32-superpack-python3.2.exe/download)
+
 [Matplotlib 1.1.0 for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0.win32-py2.7.exe/download)
+
 [Visual (a.k.a VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Win-Py2.7-5.71.exe)
 
 2. Join [github.com](http://www.github.com)

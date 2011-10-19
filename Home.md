@@ -18,7 +18,6 @@ Please contact me regarding commercial use of this software.
 1. I am a student or non-commercial researcher how do I install pvtrace on Linux?
 2. I am a student or non-commercial researcher how do I install pvtrace on MacOS?
 3. I am a student or non-commercial researcher how do I install pvtrace on Windows?
-5. I work for a company or want to use pvtrace for commercial reasons, how to I install it?
 
 ***
 
@@ -29,12 +28,13 @@ Please contact me regarding commercial use of this software.
 `sudo apt-get install python python-numpy python-visual python-matplotlib`
 
 2. Join [github.com](http://www.github.com)
-3. Fork the project
+3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
 5. Use SSH and git to clone the repository onto your computer
 6. Update the PYTHONPATH environmental variable:
 
 `cd ~`
+
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .bash_rc`
 
 ### I am a student or non-commercial researcher how do I install pvtrace on MacOS?
@@ -50,15 +50,16 @@ Please contact me regarding commercial use of this software.
 [Visual (a.k.a. VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Mac-Py2.7-5.71.zip)
 
 2. Join [github.com](http://www.github.com)
-3. Fork the project
+3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
 5. Use SSH and git to clone the repository onto your computer
-5. Update the PYTHONPATH environmental variable:
+6. Update the PYTHONPATH environmental variable:
 
 `cd ~`
+
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .profile`
 
-### I am a student or non-commercial researcher how do I install pvtrace on MacOS?
+### I am a student or non-commercial researcher how do I install pvtrace on Windows?
 
 1) Download and install the following:
 
@@ -71,7 +72,7 @@ Please contact me regarding commercial use of this software.
 [Visual (a.k.a VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Win-Py2.7-5.71.exe)
 
 2. Join [github.com](http://www.github.com)
-3. Fork the project
+3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
 5. Use SSH and git to clone the repository onto your computer
-5. Update the PYTHONPATH environmental variable so that it includes the path to your pvtrace folder ([HOW TO for Windows 7](http://www.windows7hacker.com/index.php/2010/05/how-to-addedit-environment-variables-in-windows-7/) and [HOW TO for Windows XP](http://support.microsoft.com/kb/310519) ).
+6. Update the PYTHONPATH environmental variable so that it includes the path to your pvtrace folder ([HOW TO for Windows 7](http://www.windows7hacker.com/index.php/2010/05/how-to-addedit-environment-variables-in-windows-7/) and [HOW TO for Windows XP](http://support.microsoft.com/kb/310519) ).

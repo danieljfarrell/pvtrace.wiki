@@ -23,9 +23,10 @@ Please contact me regarding commercial use of this software.
 
 ### I am a student or non-commercial researcher how do I install pvtrace on Linux?
 
-1. Install the following packages using apt-get (or similar), you need to use Python 2.7:
+Install the following packages using apt-get (or similar), you need to use Python 2.7:
 
 `sudo apt-get install python python-numpy python-visual python-matplotlib`
+
 2. Join [github.com](http://www.github.com)
 3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
@@ -38,7 +39,7 @@ Please contact me regarding commercial use of this software.
 
 ### I am a student or non-commercial researcher how do I install pvtrace on MacOS?
 
-1) Download and install the following:
+Download and install the following:
 
 [Python 2.7](http://www.python.org/ftp/python/2.7/python-2.7-macosx10.3.dmg)
 
@@ -47,6 +48,7 @@ Please contact me regarding commercial use of this software.
 [Matplotlib for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0-py2.7-python.org-macosx10.3.dmg/download)
 
 [Visual (a.k.a. VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Mac-Py2.7-5.71.zip)
+
 2. Join [github.com](http://www.github.com)
 3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
@@ -59,7 +61,7 @@ Please contact me regarding commercial use of this software.
 
 ### I am a student or non-commercial researcher how do I install pvtrace on Windows?
 
-1) Download and install the following:
+Download and install the following:
 
 [Python 2.7](http://www.python.org/ftp/python/2.7/python-2.7.msi)
 
@@ -68,6 +70,7 @@ Please contact me regarding commercial use of this software.
 [Matplotlib 1.1.0 for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0.win32-py2.7.exe/download)
 
 [Visual (a.k.a VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Win-Py2.7-5.71.exe)
+
 2. Join [github.com](http://www.github.com)
 3. Fork the project.
 4. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)

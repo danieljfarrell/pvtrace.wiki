@@ -10,6 +10,8 @@ Please make a citation to the main pvtrace project page like so:
 
 Please contact me regarding commercial use of this software.
 
+***
+
 ### Getting started with pvtrace
 
 1) Join [github.com](http://www.github.com)
@@ -29,6 +31,8 @@ Please contact me regarding commercial use of this software.
 2. MacOS install
 3. Windows install
 
+***
+
 ### Linux install
 
 * Install the following packages using apt-get (or similar), you need to use Python 2.7:
@@ -40,6 +44,8 @@ Please contact me regarding commercial use of this software.
 `cd ~`
 
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .bash_rc`
+
+***
 
 ### MacOS install
 
@@ -58,6 +64,8 @@ Download and install the following:
 `cd ~`
 
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .profile`
+
+***
 
 ### Windows install
 

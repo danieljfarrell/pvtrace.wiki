@@ -1,5 +1,17 @@
-## Using pvtrace
-pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. To join in follow the instructions below:
+### Using pvtrace
+
+![Refraction of a ray as it propagates through 3 concentric spheres.](http://i.imgur.com/3AkUE.jpg)
+
+pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. To join in follow the instructions below.
+
+If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications and also push any improvements/changes back to the main repository. 
+
+Please make a citation to the main pvtrace project page like so:
+> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials" 2011
+
+Please contact me regarding commercial use of this software.
+
+### Getting started with pvtrace
 
 1) Join [github.com](http://www.github.com)
 
@@ -12,12 +24,6 @@ pvtrace is an open source tool which I am releasing free of research purposes un
 4) Use SSH and git to clone the repository onto your computer ![Use SSH and git to clone the repository onto your computer](http://i.imgur.com/cBhpV.png)
 
 5) Follow the installation instructions below for your OS
-
-If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications and push any changes back to the original repository. Please make a citation to the main pvtrace project page like so:
-
-> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials" 2011
-
-Please contact me regarding commercial use of this software.
 
 ## FAQ
 1. Linux install

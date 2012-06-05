@@ -1,1 +1,10 @@
-<iframe width="420" height="315" src="http://www.youtube.com/embed/dlXllgy2kdk" frameborder="0" allowfullscreen></iframe>
+<script type="text/javascript" src="http://s3.www.universalsubtitles.org/embed.js">
+  ({
+       video_url: "http://www.youtube.com/watch?v=dlXllgy2kdk",
+       video_config: {
+           color1: '0xFF0000',
+           width: 640,
+           height: 480
+       }
+  })
+</script>

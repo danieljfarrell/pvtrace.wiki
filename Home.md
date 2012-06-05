@@ -6,6 +6,7 @@ pvtrace is an open source tool which I am releasing free of research purposes un
 2. Fork the project
 
 ![Fork the project](http://i.imgur.com/ceTAH.jpg)
+
 3. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
 
 4. Use SSH and git to clone the repository onto your computer ![Use SSH and git to clone the repository onto your computer](http://i.imgur.com/cBhpV.png)

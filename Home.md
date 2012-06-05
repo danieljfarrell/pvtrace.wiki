@@ -1,5 +1,5 @@
 ## Using pvtrace
-Anyone can use pvtrace for non-commercial activities (fun or research!) all I ask is that if you make modifications that those changes go back up-stream to the main repository so that everyone benefits. This is the easiest way of doing this:
+pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. To join in follow the instructions below:
 
 1. Join [github.com](http://www.github.com)
 
@@ -10,18 +10,20 @@ Anyone can use pvtrace for non-commercial activities (fun or research!) all I as
 
 4. Use SSH and git to clone the repository onto your computer ![Use SSH and git to clone the repository onto your computer](http://i.imgur.com/cBhpV.png)
 
-If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications, and push any changes back to the original repository.
+If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications and push any changes back to the original repository. Please make a citation to the main pvtrace project page like so:
+
+> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials" 2011
 
 Please contact me regarding commercial use of this software.
 
 ## FAQ
-1. I am a student or non-commercial researcher how do I install pvtrace on Linux?
-2. I am a student or non-commercial researcher how do I install pvtrace on MacOS?
-3. I am a student or non-commercial researcher how do I install pvtrace on Windows?
+1. Linux install
+2. MacOS install
+3. Windows install
 
 ***
 
-### I am a student or non-commercial researcher how do I install pvtrace on Linux?
+### Linux install
 
 Install the following packages using apt-get (or similar), you need to use Python 2.7:
 
@@ -37,7 +39,7 @@ Install the following packages using apt-get (or similar), you need to use Pytho
 
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .bash_rc`
 
-### I am a student or non-commercial researcher how do I install pvtrace on MacOS?
+### MacOS install
 
 Download and install the following:
 
@@ -59,7 +61,7 @@ Download and install the following:
 
 `echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >> .profile`
 
-### I am a student or non-commercial researcher how do I install pvtrace on Windows?
+### Windows install
 
 Download and install the following:
 

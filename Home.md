@@ -1,15 +1,15 @@
 ## Using pvtrace
 pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. To join in follow the instructions below:
 
-1. Join [github.com](http://www.github.com)
+1) Join [github.com](http://www.github.com)
 
-2. Fork the project
+2) Fork the project
 
 ![Fork the project](http://i.imgur.com/ceTAH.jpg)
 
-3. [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
+3) [Set-up your SSH key following these instructions](http://help.github.com/set-up-git-redirect)
 
-4. Use SSH and git to clone the repository onto your computer ![Use SSH and git to clone the repository onto your computer](http://i.imgur.com/cBhpV.png)
+4) Use SSH and git to clone the repository onto your computer ![Use SSH and git to clone the repository onto your computer](http://i.imgur.com/cBhpV.png)
 
 If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications and push any changes back to the original repository. Please make a citation to the main pvtrace project page like so:
 

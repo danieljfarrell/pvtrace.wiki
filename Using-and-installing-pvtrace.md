@@ -1,6 +1,6 @@
 ### Using pvtrace
 
-<img src=http://i.imgur.com/3AkUE.jpg width="233" align="right" alt="Refraction of a ray as it propagates through 3 concentric spheres.">
+<img src=http://i.imgur.com/3AkUE.jpg width="466" align="right" alt="Refraction of a ray as it propagates through 3 concentric spheres.">
 pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. To join in follow the instructions below.
 
 If you do interesting research with pvtrace I do not own any of the IP it is 100% yours, but I would like you to reference your use of the model in any publications and also push any improvements/changes back to the main repository. 

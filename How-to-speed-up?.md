@@ -8,5 +8,5 @@ This can be done in the following way:
 
 Now copy your PVtrace files including your execution script to the work folder.
 
-`chmod 700 /tmp/pvtrace` - give the file owner write,read and execute permissions on this folder
+`chmod -R 700 /tmp/pvtrace` - give the file owner write,read and execute permissions on this folder
 

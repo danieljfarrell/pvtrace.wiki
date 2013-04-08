@@ -10,3 +10,4 @@ Now copy your PVtrace files including your execution script to the work folder.
 
 `chmod -R 700 /tmp/pvtrace` - give the file owner write,read and execute permissions on this folder
 
+Now you can run your execution script at full speed!

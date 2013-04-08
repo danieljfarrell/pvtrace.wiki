@@ -1,1 +1,12 @@
-As soon as you want to throw 10000 photons you will notice, that the CPU load does not reach its maximum, and yet it takes quite a bit of computation time. The reason for that might be, that the database is being constantly written on the hard drive. You can circumvent that by running PVtrace in a RAMdisk. This way the hard disk access speed will not limit your computation. 
+As soon as you want to throw 10000 photons you will notice, that the **CPU load does not reach its maximum**, and yet it takes quite a bit of computation time. The reason for that might be, that the database is being constantly written on the hard drive. You can circumvent that by running PVtrace in a **RAMdisk**. This way the hard disk access speed will not limit your computation. 
+This can be done in the following way:
+
+# Linux 
+might require root permissions for mount 
+
+
+`mkdir /tmp/pvtrace` - generate your work folder
+
+`mount -t tmpfs -o size=64M tmpfs /tmp/pvtrace` - make the work folder a 64 MB RAMdisk
+
+chmod 777 /tmp/pvtrace` - give all users  write read and execute permissions on this folder

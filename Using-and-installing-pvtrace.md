@@ -26,7 +26,7 @@ Please contact me regarding commercial use of this software, alternative licensi
 
 5) Follow the installation instructions below for your OS
 
-## FAQ
+## Installation
 1. Linux install
 2. MacOS install
 3. Windows install

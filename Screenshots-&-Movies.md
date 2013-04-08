@@ -1,1 +1,1 @@
-[Video demonstrating the real-time ray visualiser](http://www.youtube.com/watch?v=dlXllgy2kdk)
+There was a video, I deleted my Google Plus account and it deleted the video. Grrr. I will upload a better one at some point.

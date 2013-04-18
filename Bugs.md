@@ -1,0 +1,6 @@
+### refractive index
+If you tried altering the refractive index of your material in the execution script to let's say 1.7 using:
+`pmma = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.0, refractive_index=1.7)`,
+ you probably did not obtain any different result from the previous refractive index setting. 
+
+This is because within _Materials.py_ the class `Material(object)` overwrites the value of the refractive index with its own setting in the `__init__` - method. The `super(Material, self).__init__()` is supposed to prevent that  by inheriting the changed settings in the execution script, but that seems to fail.

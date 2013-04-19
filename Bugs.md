@@ -7,4 +7,5 @@ This is because within _Materials.py_ the class `CompositeMaterial(object)` over
 
 ### solution
 Invoke `CompositeMaterial(object)` with the refractive index of let's say 1.7 as follows:
-`lsc.material = CompositeMaterial([pmma, fluro_red], refractive_index=1.7))`
+`lsc.material = CompositeMaterial([pmma, fluro_red], refractive_index=1.7))` rather than only
+`lsc.material = CompositeMaterial([pmma, fluro_red])`

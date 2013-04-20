@@ -1,5 +1,13 @@
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
+2. [Why when I change the refractive index of a material does nothing happen?](#composite_index)
+
+### Tips
+1. [Creating a RAM disk to speed up disk writes](#ram_disk)
+
+
+***
+
 
 ### Can I run concurrent simulations?<a id="concurrent"></a>
 
@@ -11,7 +19,7 @@ Concurrence can be achieved (in an inconvenient form) simply by executing the sa
 
 Notice that `seed=None` in the above line. This is important as it will ensure different streams of random numbers for each instance of the script.
 
-### Why when I change the refractive index of a material does nothing happen?
+### Why when I change the refractive index of a material does nothing happen?<a id="composite_index"></a>
 
 When you great a `Material` object in pvtrace it takes, amongst other things, a value of refractive index. This is used to determine the probability of reflection, and the angle of refraction at interfaces. If you are interested in ray-tracing transparent optics such as lens, then you simply need to setup your scene using `Material` objects. However, if you want to simulate a material which is host to luminescent dyes the approach described above does not work. For example, if you create a pmma and dye material with different refractive index,
 
@@ -28,7 +36,7 @@ The information regarding the refractive index data is lost. In pvtrace a materi
 
 Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_medium_approximations) should be used to calculate an appropriate value for the refractive index of a composited material.
 
-### Creating a RAM disk to speed up disk writes
+### Creating a RAM disk to speed up disk writes<a id="ram_disk"></a>
 
 Hard disk write operations are about 1000x slower than accessing the computers RAM. For this reason, when the database file is being constantly written to the hard drive write time can be improved significantly by using a RAM disk. A RAM disk is an abstraction which allocates a section RAM memory and makes it available to the user as if it was an attached hard disk. This way the hard disk access speed will not limit your computation. 
 

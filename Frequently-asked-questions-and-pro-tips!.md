@@ -8,7 +8,7 @@ Concurrence can be achieved (in an inconvenient form) simply by executing the sa
 
 Notice that `seed=None` in the above line. This is important as it will ensure different streams of random numbers for each instance of the script.
 
-### When I change the refractive index of a material nothing happens.
+### Why when I change the refractive index of a material does nothing happen?
 
 When you great a `Material` object in pvtrace it takes, amongst other things, a value of refractive index. This is used to determine the probability of reflection, and the angle of refraction at interfaces. If you are interested in ray-tracing transparent optics such as lens, then you simply need to setup your scene using `Material` objects. However, if you want to simulate a material which is host to luminescent dyes the approach described above does not work. For example, if you create a pmma and dye material with different refractive index,
 

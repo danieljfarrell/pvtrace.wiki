@@ -1,6 +1,6 @@
 ### Can I run concurrent simulations?
 
-Even though ray-tracing is [http://en.wikipedia.org/wiki/Embarrassingly_parallel](embarrassingly parallel), pvtrace is currently single treated; it cannot (yet) perform ray-tracing concurrently. These is not fundamental limitation, it just has not yet been implemented. Below is a suggestion on how to improve the speed of simulation.
+Even though ray-tracing is [embarrassingly parallel](http://en.wikipedia.org/wiki/Embarrassingly_parallel), pvtrace is currently single treated; it cannot (yet) perform ray-tracing concurrently. These is not fundamental limitation, it just has not yet been implemented. Below is a suggestion on how to improve the speed of simulation.
 
 Concurrence can be achieved (in an inconvenient form) simply by executing the same script multiple times. When the simulation end, the raw data (exported histograms of statistics) can be merged, this will improve the smoothness of the results. When you execute the script multiple times make sure that the each instance write to a separate database file by changing the _database_file_ keyword argument when instantiating a `Tracer` object,
 

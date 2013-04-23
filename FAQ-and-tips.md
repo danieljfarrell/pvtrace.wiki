@@ -21,7 +21,7 @@ Notice that `seed=None` in the above line. This is important as it will ensure d
 
 ### Why when I change the refractive index of a material does nothing happen?<a id="composite_index"></a>
 
-When you great a `Material` object in pvtrace it takes, amongst other things, a value of refractive index. This is used to determine the probability of reflection, and the angle of refraction at interfaces. If you are interested in ray-tracing transparent optics such as lens, then you simply need to setup your scene using `Material` objects. However, if you want to simulate a material which is host to luminescent dyes the approach described above does not work. For example, if you create a pmma and dye material with different refractive index,
+When you create a `Material` object in pvtrace it takes, amongst other things, a value of refractive index. This is used to determine the probability of reflection, and the angle of refraction at interfaces. If you are interested in ray-tracing transparent optics such as lens, then you simply need to setup your scene using `Material` objects. However, if you want to simulate a material which is host to luminescent dyes the approach described above does not work. For example, if you create a pmma and dye material with different refractive index,
 
 `pmma = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.0, refractive_index=1.5)`
 `dye  = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=1.0, refractive_index=1.7)`

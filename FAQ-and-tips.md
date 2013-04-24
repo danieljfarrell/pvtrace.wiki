@@ -1,6 +1,7 @@
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
 2. [Why when I change the refractive index of a material does nothing happen?](#composite_index)
+3. [Which format should the input absorption spectra have?](#absorption_spectra)
 
 ### Tips
 1. [Creating a RAM disk to speed up disk writes](#ram_disk)
@@ -35,6 +36,16 @@ The information regarding the refractive index data is lost. In pvtrace a materi
 `pmma_with_dye = CompositeMaterial([pmma, fluro_red], refractive_index=1.7)` **correct**
 
 Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_medium_approximations) should be used to calculate an appropriate value for the refractive index of a composited material.
+
+### Which format should the input absorption spectra have?<a id="absorption_spectra"></a>
+The file name of the absorption spectrum _fluro-red.abs.txt_ is defined in the execution script as:
+
+`file = os.path.join(PVTDATA, 'dyes', 'fluro-red.abs.txt')`
+`abs = load_spectrum(file)`
+`fluro_red = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.95, refractive_index=1.5)`
+
+The spectrum _fluro-red.abs.txt_ is a text-file with two values per line, which are separated by a tab-stop or space. The first value is the wavelength the second is the absorption. It should be placed in the work folder as such `work_folder/pvtrace/data/dyes/`.
+PVtrace uses the natural logarithm formulation of the [Labert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to divide your log10(abs) by log2.71(10) = 2.303. 
 
 ### Creating a RAM disk to speed up disk writes<a id="ram_disk"></a>
 

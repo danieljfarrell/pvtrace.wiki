@@ -39,7 +39,9 @@ Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_mediu
 
 ### Which format should the input absorption spectra have?<a id="absorption_spectra"></a>
 
-_pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to divide your log10(abs) by log2.71(10) = 2.303. 
+_pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to convert your log10(abs) to base e,
+
+![Conversion from base-10 to base-e absorption coefficient.](http://i.imgur.com/E02OjNi.png)
 
 For example, to make a material using the bundled absorption coefficient data file _fluro-red.abs.txt_,
 

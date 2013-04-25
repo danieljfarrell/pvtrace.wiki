@@ -38,14 +38,17 @@ The information regarding the refractive index data is lost. In pvtrace a materi
 Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_medium_approximations) should be used to calculate an appropriate value for the refractive index of a composited material.
 
 ### Which format should the input absorption spectra have?<a id="absorption_spectra"></a>
-The file name of the absorption spectrum _fluro-red.abs.txt_ is defined in the execution script as:
 
-`file = os.path.join(PVTDATA, 'dyes', 'fluro-red.abs.txt')`
-`abs = load_spectrum(file)`
-`fluro_red = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.95, refractive_index=1.5)`
+_pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to divide your log10(abs) by log2.71(10) = 2.303. 
 
-The spectrum _fluro-red.abs.txt_ is a text-file with two values per line, which are separated by a tab-stop or space. The first value is the wavelength the second is the absorption. It should be placed in the work folder as such `work_folder/pvtrace/data/dyes/`.
-PVtrace uses the natural logarithm formulation of the [Labert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to divide your log10(abs) by log2.71(10) = 2.303. 
+For example, to make a material using the bundled absorption coefficient data file _fluro-red.abs.txt_,
+
+    file = os.path.join(PVTDATA, 'dyes', 'fluro-red.abs.txt')
+    abs = load_spectrum(file)
+    fluro_red = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.95, refractive_index=1.5)
+
+The spectrum _fluro-red.abs.txt_ is a text-file with two values per line, which are separated by a tab-stop or space. The first value is the wavelength (in nanometers) the second is the absorption coefficient (in inverse meters). When using your own data with _pvtrace_ please convert you absorption coefficient files to base e and place them in the work folder as such `work_folder/pvtrace/data/dyes/`.
+
 
 ### Creating a RAM disk to speed up disk writes<a id="ram_disk"></a>
 

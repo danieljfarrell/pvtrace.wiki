@@ -43,6 +43,8 @@ _pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http:
 
 ![Conversion from base-10 to base-e absorption coefficient.](http://i.imgur.com/E02OjNi.png)
 
+### What is the data format for input data such as absorption coefficient?<a id="abs_format"></a>
+
 For example, to make a material using the bundled absorption coefficient data file _fluro-red.abs.txt_,
 
     file = os.path.join(PVTDATA, 'dyes', 'fluro-red.abs.txt')

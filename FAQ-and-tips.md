@@ -38,11 +38,13 @@ The information regarding the refractive index data is lost. In pvtrace a materi
 
 Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_medium_approximations) should be used to calculate an appropriate value for the refractive index of a composited material.
 
-### Which format should the input absorption spectra have?<a id="absorption_spectra"></a>
+### What units should I use for absorption coefficient data?<a id="absorption_spectra"></a>
 
 _pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http://en.wikipedia.org/wiki/Beer%E2%80%93Lambert_law). That means, that the absorption spectra used must be represented as logarithms of the absorption with basis e=2.71... . If you are provided with absorption spectra represented as decadic logarithms of the absorption (basis 10) you will have to convert your log10(abs) to base e,
 
 ![Conversion from base-10 to base-e absorption coefficient.](http://i.imgur.com/E02OjNi.png)
+
+The units of absorption coefficient are expected to be *per meter*. For spectral data the x-axis is expected to be in units of *nanometers*.
 
 ### What is the data format for input data such as absorption coefficient?<a id="abs_format"></a>
 

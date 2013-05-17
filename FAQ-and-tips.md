@@ -1,7 +1,8 @@
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
 2. [Why when I change the refractive index of a material does nothing happen?](#composite_index)
-3. [Which format should the input absorption spectra have?](#absorption_spectra)
+3. [What units should I use for absorption coefficient data?](#absorption_spectra)
+4. [What file format should I use for input data?](#abs_format)
 
 ### Tips
 1. [Creating a RAM disk to speed up disk writes](#ram_disk)

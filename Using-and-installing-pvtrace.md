@@ -57,7 +57,7 @@ Download and install the following:
 
 * [Matplotlib for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0-py2.7-python.org-macosx10.3.dmg/download)
 
-* [Visual (a.k.a. VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Mac-Py2.7-5.71.zip)
+* [Visual (a.k.a. VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Mac-Py2.7-5.74.zip)
 
 * Update the PYTHONPATH environmental variable:
 
@@ -77,6 +77,6 @@ Download and install the following:
 
 * [Matplotlib 1.1.0 for Python 2.7](http://sourceforge.net/projects/matplotlib/files/matplotlib/matplotlib-1.1.0/matplotlib-1.1.0.win32-py2.7.exe/download)
 
-* [Visual (a.k.a VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Win-Py2.7-5.71.exe)
+* [Visual (a.k.a VPython) for Python 2.7](http://vpython.org/contents/download/VPython-Win-Py2.7-5.74.exe)
 
 * Update the PYTHONPATH environmental variable so that it includes the path to your pvtrace folder ([HOW TO for Windows 7](http://www.windows7hacker.com/index.php/2010/05/how-to-addedit-environment-variables-in-windows-7/) and [HOW TO for Windows XP](http://support.microsoft.com/kb/310519) ).

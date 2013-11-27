@@ -57,7 +57,7 @@ For example, to make a material using the bundled absorption coefficient data fi
 
 The spectrum _fluro-red.abs.txt_ is a text-file with two values per line, which are separated by a tab-stop or space. The first value is the wavelength (in nanometers) the second is the absorption coefficient (in inverse meters). When using your own data with _pvtrace_ please convert you absorption coefficient files to base e and place them in the work folder as such `work_folder/pvtrace/data/dyes/`.
 
-### [What does the data mean in the output file (optical efficiency etc.)?<a id="ouput_format"></a>
+### What does the data mean in the output file (optical efficiency etc.)?<a id="ouput_format"></a>
 
 If you run one of the example scripts for a basic luminescence concentrator the output will summerise where all of the input photons ended up. Let's look at the output file lines:
 

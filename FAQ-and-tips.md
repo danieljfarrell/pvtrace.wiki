@@ -65,13 +65,10 @@ If you run one of the example scripts for a basic luminescence concentrator the 
 
 Simply the tun time in seconds.
 
-> Technical details:
->
-> 	 Generated 	1000
->
-> 	 Killed 	49
->
-> 	 Thrown 	951
+Technical details:
+         Generated 	1000
+ 	 Killed 	49
+ 	 Thrown 	951
 
 *Generated* is the number of rays that you specified to use for the simulation. However, ray tracing is not perfect and sometime if an error occurs or a ray is trapped in an infinite loop there needs to be a termination criteria. For these reasons sometimes rays are terminated and their presence is erased from history. *Killed* tells you the number of rays that were terminated, *Thrown* simply tells you *Generated* - *Killed*. That is, *Thrown* is the actual number of rays that entered the scene and died of natural causes.
 

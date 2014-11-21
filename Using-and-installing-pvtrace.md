@@ -6,9 +6,9 @@ pvtrace is an open source tool which I am releasing free of research purposes un
 If you do interesting research with pvtrace please let me know! If you make any changes which enhance the code that I will be very happy to include them in the project.
 
 Please make a citation to the main pvtrace project page like so:
-> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials", http://github.com/danieljfarrell/pvtrace
+> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials", http://dx.doi.org/10.5281/zenodo.12820
 
-Please contact me regarding commercial use of this software, alternative licensing is available.
+**Please contact me regarding commercial use of this software, alternative licensing is available.**
 
 ***
 

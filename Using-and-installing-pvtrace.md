@@ -1,6 +1,6 @@
 ### Using pvtrace
 
-**If you use pvtrace please make citation.**
+**If you use pvtrace please make a citation:**
 
 Daniel J Farrell, *"pvtrace: optical ray tracing for photovoltaic devices and luminescent materials"*, http://dx.doi.org/10.5281/zenodo.12820
 

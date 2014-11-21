@@ -1,12 +1,14 @@
 ### Using pvtrace
 
 <img src=http://i.imgur.com/3AkUE.jpg width="466" align="right" alt="Refraction of a ray as it propagates through 3 concentric spheres.">
+
+**If you use pvtrace please make citation.**
+
+Daniel J Farrell, *"pvtrace: optical ray tracing for photovoltaic devices and luminescent materials"*, http://dx.doi.org/10.5281/zenodo.12820
+
 pvtrace is an open source tool which I am releasing free of research purposes under the GPL license. It is already a useful tool and has been used for luminescent concentrator research and geometric light-trapping for solar cell. My hope is that through collaboration pvtrace will grow ever more capable and be a useful tool for the community. At the moment pvtrace is targeted as researchers who need to develop at ray-tracing tools but don't want to start from zero; it is not really aimed at "users". To join in follow the instructions below.
 
 If you do interesting research with pvtrace please let me know! If you make any changes which enhance the code that I will be very happy to include them in the project.
-
-Please make a citation to the main pvtrace project page like so:
-> Daniel J Farrell, "pvtrace: optical ray tracing for photovoltaic devices and luminescent materials", http://dx.doi.org/10.5281/zenodo.12820
 
 **Please contact me regarding commercial use of this software, alternative licensing is available.**
 

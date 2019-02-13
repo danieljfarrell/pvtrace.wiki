@@ -81,8 +81,4 @@ echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >
 
 ### (Optional) Install VPython to visualise simulation
 
-* In the Anaconda prompt or terminal window with the `pvtrace_env` activated,
-
-```
-pip install vpython
-```
+* Install VPython https://vpython.org/presentation2018/install.html

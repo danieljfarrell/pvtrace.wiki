@@ -31,35 +31,15 @@ I need to make installing pvtrace more user friendly, but until then please use 
 
 ### Creating the development environment
 
-1)  Download [Anaconda for Python 2.7](https://www.anaconda.com/distribution/) to create the environment.
+1)  Download [Anaconda for Python 3.7](https://www.anaconda.com/distribution/) to create the environment.
 
-2) Save the following to your computer as `environment.yml`,
- 
-```
-name: pvtrace_env
-channels:
-  - defaults
-  - pkgs/main
-  - pkgs/free
-dependencies:
-  - certifi=2018.11.29=py27_0
-  - numpy=1.6.2=py27_4
-  - pip=19.0.1=py27_0
-  - python=2.7.15=hcb6e200_7
-  - setuptools=40.7.3=py27_0
-  - sqlite=3.26.0=h0c8e037_0
-  - vc=9=h7299396_1
-  - vs2008_runtime=9.00.30729.1=hfaea7d5_1
-  - wheel=0.32.3=py27_0
-  - wincertstore=0.2=py27hf04cefb_0
-prefix: C:\Users\daniel.farrell\AppData\Local\Continuum\anaconda3\envs\pvtrace_env
-```
+2) Use the `environment.yml` file that comes with the source code to create the python environment `pvtrace_env`, https://github.com/danieljfarrell/pvtrace/blob/master/environment.yml
 
 3) Using Anaconda Navigator click the `import` button. Name the new environment `python_env` and navigate to the `environment.yml` file you just saved. Now create the environment.
 
-4) If running on Windows open a new Anaconda Prompt and type `activate pvtrace_env`. If running on MacOS or Linux open an new terminal window and type `source activate pvtrace_env`.
+4) If running on Windows open a new Anaconda Prompt and type `activate pvtrace_env`. If running on MacOS or Linux open a new terminal window and type `source activate pvtrace_env`.
 
-5) Add the folder named `pvtrace` (this is the one containing the README.md) to you system PYTHONPATH. On Windows you can do this in the command prompt `set PYTHONPATH=%PYTHONPATH%;C:\<path to pvtrace dir>\pvtrace`. On MacOS or Linux type `export PYTHONPATH=$PYTHONPATH:/<path to pvtrace dir>/pvtrace`. Obviously replace *<path to pvtrace dir>* with the real path! Note, this will add the path for this session only. If you close the window you will have to repeat this step. See below if you want to permanently add pvtrace to you PYTHONPATH.
+5) Add the folder named `pvtrace` (this is the one containing the README.md) to you system PYTHONPATH. On Windows you can do this in the command prompt `set PYTHONPATH=%PYTHONPATH%;C:\<path to pvtrace dir>\pvtrace`. On MacOS or Linux type `export PYTHONPATH=$PYTHONPATH:/<path to pvtrace dir>/pvtrace`. Obviously, replace *<path to pvtrace dir>* with the real path! Note, this will add the path for this session only. If you close the window you will have to repeat this step. See below if you want to permanently add pvtrace to your PYTHONPATH.
 
 ### (Optional) Permanent PYTHONPATH changes
 

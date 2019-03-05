@@ -61,4 +61,4 @@ echo PYTHONPATH="${PYTHONPATH}:/path/to/pvtrace/directory"; export PYTHONPATH; >
 
 ### (Optional) Install VPython to visualise simulation
 
-* Install VPython https://vpython.org/presentation2018/install.html
+* pvrace uses VPython https://vpython.org/presentation2018/install.html to render the scene and photons. Read the page for more details, but you can install as `conda install -c vpython vpython` or `pip install vpython`.

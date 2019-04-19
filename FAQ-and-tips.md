@@ -2,7 +2,7 @@
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
 2. [What units should I use for absorption coefficient data?](#absorption_spectra)
-3. [(pvtrace v1.4 only) What is the data format for input data such as absorption coefficient?]<a id="abs_format"></a>
+3. [(pvtrace v1.4 only) What is the data format for input data such as absorption coefficient?](#abs_format)
 4. [(pvtrace v1.4 only) What does the data mean in the output file?](#output_format)
 
 ***

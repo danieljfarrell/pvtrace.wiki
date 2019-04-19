@@ -1,8 +1,9 @@
 
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
-3. [What units should I use for absorption coefficient data?](#absorption_spectra)
-
+2. [What units should I use for absorption coefficient data?](#absorption_spectra)
+3. [(pvtrace v1.4 only) What is the data format for input data such as absorption coefficient?]<a id="abs_format"></a>
+4. [(pvtrace v1.4 only) What does the data mean in the output file?](#output_format)
 
 ***
 
@@ -76,20 +77,3 @@ Note that,
 2. Similarly for solar photons 'left 0.0%', 'top 4.5%' and 'bottom 44.8%' mean that no rays from the light source exited from the left surface, and 4.5% of the incident rays exited the scene by reflecting from the top and 44% of the incident rays where transmitted through without being absorbed.
 
 In summary the output files provides a nice overview for the fate of entering rays for a very simply bare plastic sheet containing dyes. For more details simulation it would be better to includes solar cells layers where you wish to collect photons and simply count the rays which hit those layers to determine the optical efficiency for you specific configuration. 
-
-### Creating a RAM disk to speed up disk writes<a id="ram_disk"></a>
-
-Hard disk write operations are about 1000x slower than accessing the computers RAM. For this reason, when the database file is being constantly written to the hard drive write time can be improved significantly by using a RAM disk. A RAM disk is an abstraction which allocates a section RAM memory and makes it available to the user as if it was an attached hard disk. This way the hard disk access speed will not limit your computation. 
-
-This can be done in the following way on Linux:
-
- 
-`mkdir /tmp/pvtrace` - generate your work folder
-
-`mount -t tmpfs -o size=64M tmpfs /tmp/pvtrace` - make the work folder a 64 MB RAM disk (might require root permissions)
-
-Now copy your pvtrace files including your execution script to the work folder.
-
-`chmod -R 700 /tmp/pvtrace` - give the file owner write,read and execute permissions on this folder
-
-Now you can run your execution script at full speed!

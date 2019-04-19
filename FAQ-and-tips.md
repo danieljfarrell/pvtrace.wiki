@@ -1,12 +1,7 @@
+
 ### Questions
 1. [Can I run concurrent simulations?](#concurrent)
-2. [Why when I change the refractive index of a material does nothing happen?](#composite_index)
 3. [What units should I use for absorption coefficient data?](#absorption_spectra)
-4. [What file format should I use for input data?](#abs_format)
-5. [What does the data mean in the output file (optical efficiency etc.)?](#output_format)
-
-### Tips
-1. [Creating a RAM disk to speed up disk writes](#ram_disk)
 
 
 ***
@@ -14,30 +9,7 @@
 
 ### Can I run concurrent simulations?<a id="concurrent"></a>
 
-Even though ray-tracing is [embarrassingly parallel](http://en.wikipedia.org/wiki/Embarrassingly_parallel), pvtrace is currently single treated; it cannot (yet) perform ray-tracing concurrently. These is not fundamental limitation, it just has not yet been implemented. Below is a suggestion on how to improve the speed of simulation.
-
-Concurrence can be achieved (in an inconvenient form) simply by executing the same script multiple times. When the simulation end, the raw data (exported histograms of statistics) can be merged, this will improve the smoothness of the results. When you execute the script multiple times make sure that the each instance write to a separate database file by changing the _database_file_ keyword argument when instantiating a `Tracer` object,
-
-`tracer = Trace(scene=scene, ..., seed=None, database_file="/tmp/pvtracedb.sql")`
-
-Notice that `seed=None` in the above line. This is important as it will ensure different streams of random numbers for each instance of the script.
-
-### Why when I change the refractive index of a material does nothing happen?<a id="composite_index"></a>
-
-When you create a `Material` object in pvtrace it takes, amongst other things, a value of refractive index. This is used to determine the probability of reflection, and the angle of refraction at interfaces. If you are interested in ray-tracing transparent optics such as lens, then you simply need to setup your scene using `Material` objects. However, if you want to simulate a material which is host to luminescent dyes the approach described above does not work. For example, if you create a pmma and dye material with different refractive index,
-
-`pmma = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=0.0, refractive_index=1.5)`
-`dye  = Material(absorption_data=abs, emission_data=ems, quantum_efficiency=1.0, refractive_index=1.7)`
-
-Then group these materials using the `CompositeMaterial` class,
-
-`pmma_with_dye = CompositeMaterial([pmma, fluro_red])` **incorrect**
-
-The information regarding the refractive index data is lost. In pvtrace a material can only have one value of refractive index. To change the refractive index when using combined host-dye materials a value of refractive index needs to be specified when creating the `CompsiteMaterial`,
-
-`pmma_with_dye = CompositeMaterial([pmma, fluro_red], refractive_index=1.7)` **correct**
-
-Note that [Effective medium theory](http://en.wikipedia.org/wiki/Effective_medium_approximations) should be used to calculate an appropriate value for the refractive index of a composited material.
+Not at the moment, but there is an issue to resolve this and it will be added to the project.
 
 ### What units should I use for absorption coefficient data?<a id="absorption_spectra"></a>
 
@@ -47,7 +19,7 @@ _pvtrace_ uses the natural logarithm formulation of the [Lambert-Beer Law](http:
 
 The units of absorption coefficient are expected to be *per meter*. For spectral data the x-axis is expected to be in units of *nanometers*.
 
-### What is the data format for input data such as absorption coefficient?<a id="abs_format"></a>
+### (pvtrace v1.4 only) What is the data format for input data such as absorption coefficient?<a id="abs_format"></a>
 
 For example, to make a material using the bundled absorption coefficient data file _fluro-red.abs.txt_,
 
@@ -57,9 +29,9 @@ For example, to make a material using the bundled absorption coefficient data fi
 
 The spectrum _fluro-red.abs.txt_ is a text-file with two values per line, which are separated by a tab-stop or space. The first value is the wavelength (in nanometers) the second is the absorption coefficient (in inverse meters). When using your own data with _pvtrace_ please convert you absorption coefficient files to base e and place them in the work folder as such `work_folder/pvtrace/data/dyes/`.
 
-### What does the data mean in the output file (optical efficiency etc.)?<a id="output_format"></a>
+### (pvtrace v1.4 only) What does the data mean in the output file (optical efficiency etc.)?<a id="output_format"></a>
 
-If you run one of the example scripts for a basic luminescence concentrator the output will summerise where all of the input photons ended up. Let's look at the output file lines:
+If you run one of the example scripts for a basic luminescence concentrator the output will summarise where all of the input photons ended up. Let's look at the output file lines:
 
     Run Time:  1692.63570747
 
